@@ -4,50 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon Portfolio</title>
+    <link rel="shortcut icon" href="image/logo port.jpeg" type="image/*">
+    <meta name="description" content="portfolio">
+    <meta name="keywords" content="web development, Abidjan , côte d'ivoire, coding, front-end">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 
 <body>
 
-<nav>
-    <a href="#accueil">Accueil</a>
-    <a href="#apropos">A propos</a>
-    <a href="#travail">Travail</a>
-    <a href="#cv">CV</a>
-    <a href="#contacts">Contacts</a>
+<nav class="navbar">
+     <div>
+         <img src="image/logo port.jpeg" alt="logo">
+     </div>
+    <div class="menu">
+        <a href="#accueil">ACCUEIL</a>
+        <a href="#apropos">A PROPOS</a>
+       <a href="#travail">TRAVAIL</a>
+       <a href="#cv">CV</a>
+      <a href="#contacts">CONTACTS</a>
+    </div>
 </nav>
 
+
 <!-- Accueil -->
- <section id="#accueil">
-     <h1>Bienvenue sur mon site</h1>
-     <p> Ce site présente mon profil en tant que developpeur front-end</p>
+ <section class="hero" id="#accueil">
+     <div class="texte-hero">
+         <h1>Transformons vos idées en expériences digitales </h1>
+         <p> Ce site présente mon profil en tant que developpeur front-end</p>
+         <a href=""> Contactez-moi</a>
+     </div>
 </section>
 
 <!-- A propos -->
-  <section id="#apropos">
-     <h2> A propos</h2>
-     <p> Je suis un passionné du développement web, spécialisé dans le front-end. J'aime créer des sites modernes, interactifs et accessibles.</p>
+  <section class="apropos" id="#apropos">
+     <div> 
+          <h2> A PROPOS</h2>
+          <img src="images/portfolio.jpg" alt="">
+             <p> Je suis un passionné de développement web, spécialisé dans le front-end. J'aime créer des sites modernes, interactifs, accessibles et responsifs en fonction des idées recommandées par la clientelle .</p>
+     </div>
 </section>
 
 <!-- travail -->
- <section id="travail">
-     <h2>Travail</h2>
-     <p>Quelques projets réalisés:</p>
-     <ul>
-        <li>Portfolio personnel</li>
-        <li> Site de service de nettoyage </li>
-     </ul>
+ <section class="travail" id="travail">
+      <div>
+         <h2>Travail</h2>
+         <p> Je réalise plusieurs projets dont :</p>
+         <ul>
+              <li>Portfolio personnel</li>
+              <li> Site de service de nettoyage </li>
+             <li> Site de restaurant </li>
+         </ul>
+      </div>
 </section>
 <!-- cv -->
-    <section>
-     <h2>CV</h2>
-     <p> Télecharger mon CV ici</p>
-      <a href="cv.pdf"> Download</a>
+    <section class="cv">
+      <div> 
+         <h2>CV</h2>
+         <p> Télecharger mon CV ici <a href="cv.pdf"> Download</a></p>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact">
+       <div>
+         <h2> Contactez-moi</h2>
+         <p> N’hésitez pas à me laisser un message pour une collaboration ou un projet.</p>
+         <h3> Mes  :</h3>
+         <p> Email:
+         <a href="emailto://digbayannkevin@gmail.com"> digbayannkevin@gmail.com</a>
+         </p>
+         <p> Téléphone:
+         <a href="tel://+2250768627231">+225 07 68 62 72 31</a>
+         </p>
+       </div>
     </section>
 
     <!-- footer -->
-     <footer>
-       <p> 2025 Mon portfolio. Tous droits réservés. </p>
+     <footer class="footer">
+     <div>
+         <p> 2025 Mon portfolio. Tous droits réservés. </p>
+     </div>
      </footer>
 
 

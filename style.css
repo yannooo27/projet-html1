@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+     padding: 0;
+     margin: 0;
+     font-family: "Roboto", sans-serif;
+} 
+
+.navbar{
+     background-color: #e7c175;
+     padding: 2rem;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+.navbar img{
+     width: 5rem;
+     border-radius: 30px;
+}
+.menu{
+     display: flex;
+     gap: 25px;
+}
+.menu a{
+     text-decoration: none;
+     color: #4b2727;
+     margin-right: 3rem;
+     font-weight: 1000;
+     transition: all 0.5s ease;
+}
+.menu a:hover{
+     background-color: black;
+     color: #4f8b35;
+     border-radius: 30px;
+     padding: 10px;
+}
+
+/*section hero*/
+.hero{
+     width: 100%;
+     height: 120vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: linear-gradient(rgba(0,0,0, 0.4), rgba(109,88,88, 0.3)), url(../image/heroport.jpeg);
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+}
+.texte-hero{
+     color: rgb(255, 255, 255);
+     text-align: center;
+}
+.texte-hero h1{
+     font-size: 3rem;
+     font-weight: bold;
+     text-transform: uppercase;
+     margin-bottom: 1rem;
+}
+.texte-hero p{
+     font-size: 1.8rem;
+     margin-bottom: 5rem;
+}
+.texte-hero a{
+     font-size: 1.5rem;
+     color: beige;
+     text-decoration: none;
+     transition: all 0.5s ease;
+     font-weight: bold;
+     background-color: #b19b9ba1;
+     padding: 10px;
+     border-radius: 15px;
+}
+.texte-hero a:hover{
+     background-color: black;
+     color: #4f8b35;
+     padding: 15px;
+}
+
+/*a propos*/
+.apropos{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     margin-top: 5rem;
+     gap: 20px;
+}
+.apropos h2{
+     text-align: center;
+     font-size: 2rem;
+     font-weight: bold;
+}
+.apropos img{
+     display: flex;
+     width: 50rem;
+     align-items: center;
+     margin-top: -0.5rem;
+}
+.apropos p{
+     font-size: 1.5rem;
+     text-align: center;
+}
+
+/*travail*/
+.travail{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     margin-top: 5rem;
+     gap: 20px;
+}
+.travail h2{
+      text-align: center;
+     font-size: 2rem;
+     font-weight: bold;
+     margin-bottom: 1.5rem;
+}
+.travail p{
+     font-size: 1.5rem;
+     text-align: center;
+     margin-bottom: 1rem;
+}
+.travail li{
+     font-size: 1.2rem;
+}
+
+/*cv*/
+.cv{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     margin-top: 5rem;
+     gap: 20px;
+}
+.cv h2{
+      text-align: center;
+     font-size: 2rem;
+     font-weight: bold;
+     margin-bottom: 1.5rem;
+}
+.cv p{
+      font-size: 1.5rem;
+     text-align: center;
+     margin-bottom: 1rem;
+}
+.cv a{
+     text-decoration: none;
+     font-weight: bold;
+     transition: all 0.5s ease;
+}
+.cv a:hover{
+     background-color: #d4787872;
+     color: #ce8a00;
+     border-radius: 50px;
+     padding: 20px;
+}
+
+/*contact*/
+.contact{
+      display: flex;
+     align-items: center;
+     justify-content: center;
+     margin-top: 5rem;
+     gap: 20px;
+}
+.contact h2{
+      text-align: center;
+     font-size: 2rem;
+     font-weight: bold;
+     margin-bottom: 1.5rem;
+}
+.contact h3{
+     font-size: 2rem;
+     font-weight: bold;
+     margin-bottom: 1.5rem;
+}
+.contact p{
+     font-size: 1.5rem;
+     text-align: center;
+     margin-bottom: 1rem;
+}
+.contact a{
+     text-decoration: none;
+     font-weight: bold;
+     transition: all 0.5s ease;
+}
+.contact a:hover{
+      background-color: #d4787872;
+     color: #ce8a00;
+     border-radius: 50px;
+     padding: 20px;
+}
+
+/*footer*/
+.footer{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+      margin-top: 5rem;
+}
